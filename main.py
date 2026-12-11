@@ -8,11 +8,10 @@ script so the result can be inspected by hand.
 
 from pathlib import Path
 
-# The notice, rewritten. Setup mirrors the original wording so the
-# reader recognises the message instantly; the second sentence flips
-# it: the session died, the deadline did not. Punchline on the last
-# word, nothing after it to soften the sting.
-ENTRY_LINE = "Your session has expired. Your deadline has not."
+# The notice, rewritten. Short setup, then the flip: the safety net
+# everyone counted on never existed. Punchline on the last word,
+# nothing after it to soften the sting.
+ENTRY_LINE = "Session expired. Autosave was a rumor."
 
 
 def pick_output_dir() -> Path:

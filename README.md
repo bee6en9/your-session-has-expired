@@ -7,7 +7,7 @@
 One-line rewrite of the "your session has expired, please log in again"
 notice, written to `/output/entry.txt` by `main.py`:
 
-> Your session has expired. Your deadline has not.
+> Session expired. Autosave was a rumor.
 
 ## Run it
 
