@@ -8,9 +8,9 @@ script so the result can be inspected by hand.
 
 from pathlib import Path
 
-# Short setup, then the flip: the safety net everyone counted on
-# never existed. Punchline on the last word, nothing after it.
-ENTRY_LINE = "Session expired. Autosave was a rumor."
+# The system confesses its own misreading: deep focus looked like
+# inactivity. Punchline on the last word, nothing after it.
+ENTRY_LINE = "Your session expired. We mistook your focus for death."
 
 
 def pick_output_dir() -> Path:
